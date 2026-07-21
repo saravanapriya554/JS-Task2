@@ -15,16 +15,16 @@ console.log("Permanent:",is_permanent);             //Permanent: true
 
 //Task-2 - Student Details:
 let student={
-    Name:"Priya",
-    Age:29,
-    Course:"Full Stack Developer",
-    College:"ABC College",
-    Passed:true
+    name:"Priya",
+    age:29,
+    course:"MCA",
+    college:"ABC College",
+    passed_status:true
 }
 
-console.log("Student Name:",student.Name);                    //Student Name: Priya
-console.log("Course:",student.Course);                        //Course: Full Stack Developer
-console.log("Passed Status:",student.Passed);                 //Passed Status: true
+console.log("Student Name:",student.name);                    //Student Name: Priya
+console.log("Course:",student.course);                        //Course: MCA
+console.log("Passed Status:",student.passed_status);                 //Passed Status: true
 
 
 //Task-3 - Shopping Cart:
